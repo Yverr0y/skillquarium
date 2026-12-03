@@ -4,9 +4,9 @@
   "skills": 2235,
   "expert_profiles": 503,
   "nodes": 2308,
-  "edges": 16623,
+  "edges": 16621,
   "generic_names_blocked": 30,
-  "tier1_edges": 5026,
+  "tier1_edges": 5024,
   "tier2_edges": 727,
   "alias_edges": 4643,
   "discipline_edges": 599,
@@ -20,13 +20,13 @@
   "orphan_count": 125,
   "orphan_rate": 0.0559,
   "by_provenance": {
-   "EXTRACTED": 15837,
+   "EXTRACTED": 15835,
    "ASSERTED": 668,
    "INFERRED": 118
   },
   "by_relation": {
    "in_domain": 2235,
-   "references": 13080,
+   "references": 13078,
    "in_discipline": 599,
    "touches": 522,
    "has_step": 69,
@@ -38797,15 +38797,6 @@
   {
    "src": "apollo-mcp-server",
    "rel": "references",
-   "dst": "protobuf",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "protobuf named in apollo-mcp-server/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "apollo-mcp-server",
-   "rel": "references",
    "dst": "rover",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -47630,6 +47621,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "browser-use named in verification/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "browser-use",
+   "rel": "references",
+   "dst": "worktrunk",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of worktrunk appears in browser-use/SKILL.md",
    "status": "accepted"
   },
   {
@@ -60005,15 +60005,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "core referenced in code/link context in glycobiologist/SKILL.md",
-   "status": "accepted"
-  },
-  {
-   "src": "core",
-   "rel": "references",
-   "dst": "modern-web-guidance",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "modern-web-guidance named in core/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -109564,15 +109555,6 @@
   {
    "src": "modern-web-guidance",
    "rel": "references",
-   "dst": "core",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "modern-web-guidance named in core/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "modern-web-guidance",
-   "rel": "references",
    "dst": "modal",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -135560,15 +135542,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "protobuf named in android-performance/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "protobuf",
-   "rel": "references",
-   "dst": "apollo-mcp-server",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "protobuf named in apollo-mcp-server/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -180902,6 +180875,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "domain from vault/notes layout",
+   "status": "accepted"
+  },
+  {
+   "src": "worktrunk",
+   "rel": "references",
+   "dst": "browser-use",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "curated alias of worktrunk appears in browser-use/SKILL.md",
    "status": "accepted"
   },
   {
