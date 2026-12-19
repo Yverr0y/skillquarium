@@ -9215,9 +9215,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/wizard/SKILL.md",
-      "skillFolderHash": "937925e7d23471881ab9cdd0c04cc61af9c36a4d",
+      "skillFolderHash": "911dd23e736b0e9446790281d29c69e4413c7113",
       "installedAt": "2026-08-20T03:52:01.621Z",
-      "updatedAt": "2026-12-04T14:47:41.194Z"
+      "updatedAt": "2026-12-19T12:29:21.006Z"
     },
     "ask-matt": {
       "source": "mattpocock/skills",
@@ -9307,9 +9307,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "skillFolderHash": "0b4c5caae7759a359178e2958ee89643864ab5c1",
+      "skillFolderHash": "6127a96e3b4cb8bdb3a5f088d3a549c20863c3e0",
       "installedAt": "2026-08-20T03:52:19.225Z",
-      "updatedAt": "2026-12-16T17:25:47.013Z"
+      "updatedAt": "2026-12-19T12:29:21.638Z"
     },
     "tdd": {
       "source": "mattpocock/skills",
@@ -9527,9 +9527,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/Imbad0202/academic-research-skills.git",
       "skillPath": "academic-paper/SKILL.md",
-      "skillFolderHash": "5d08128b87f1e03f07f6335d1c7323e651d5c1b9",
+      "skillFolderHash": "cddc69b8ec371f427029a3ae30a9a6a3bd476715",
       "installedAt": "2026-08-21T01:50:31.544Z",
-      "updatedAt": "2026-12-18T13:00:42.631Z"
+      "updatedAt": "2026-12-19T12:29:25.172Z"
     },
     "academic-paper-reviewer": {
       "source": "Imbad0202/academic-research-skills",
@@ -10443,9 +10443,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/databricks/databricks-agent-skills.git",
       "skillPath": "skills/databricks-ai-functions/SKILL.md",
-      "skillFolderHash": "ffc7f91c0a2fbc996ba366d2c605499535346552",
+      "skillFolderHash": "19a164c4d1a4f43a9b3336246ac8e269597c15ff",
       "installedAt": "2026-08-23T17:20:36.096Z",
-      "updatedAt": "2026-12-18T13:00:51.947Z"
+      "updatedAt": "2026-12-19T12:29:28.297Z"
     },
     "databricks-aibi-dashboards": {
       "source": "databricks/databricks-agent-skills",
@@ -10533,9 +10533,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/databricks/databricks-agent-skills.git",
       "skillPath": "skills/databricks-execution-compute/SKILL.md",
-      "skillFolderHash": "dbd703f56785b3e5c164f7c80da43278183a1d7d",
+      "skillFolderHash": "1b6c64021a5b768cba9451fffe2efe4b2a412e74",
       "installedAt": "2026-08-23T17:20:36.149Z",
-      "updatedAt": "2026-12-18T13:01:10.868Z"
+      "updatedAt": "2026-12-19T12:29:33.704Z"
     },
     "databricks-genie-agents": {
       "source": "databricks/databricks-agent-skills",
@@ -10560,9 +10560,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/databricks/databricks-agent-skills.git",
       "skillPath": "skills/databricks-jobs/SKILL.md",
-      "skillFolderHash": "b2a3b73fc7aec3996e4aee602a6078ceafc1fd4d",
+      "skillFolderHash": "46a7f7fca9f5ec8cbe1d2dcc87a9fe8f75c78e42",
       "installedAt": "2026-08-23T17:20:36.160Z",
-      "updatedAt": "2026-12-16T17:25:55.244Z"
+      "updatedAt": "2026-12-19T12:29:36.037Z"
     },
     "databricks-lakebase": {
       "source": "databricks/databricks-agent-skills",
@@ -10623,18 +10623,18 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/databricks/databricks-agent-skills.git",
       "skillPath": "skills/databricks-pipelines/SKILL.md",
-      "skillFolderHash": "6568519f5a359d70c4b4f6c5c865c9e1ba8649b4",
+      "skillFolderHash": "b7d746104156c1ec4d01acd05764821fbc40c6c7",
       "installedAt": "2026-08-23T17:20:36.191Z",
-      "updatedAt": "2026-12-18T13:01:27.058Z"
+      "updatedAt": "2026-12-19T12:29:40.226Z"
     },
     "databricks-python-sdk": {
       "source": "databricks/databricks-agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/databricks/databricks-agent-skills.git",
       "skillPath": "skills/databricks-python-sdk/SKILL.md",
-      "skillFolderHash": "9911999ec65890d92829406822843e904d8d6dad",
+      "skillFolderHash": "434757decc6ed581997bfa2e75b5ae508d3b16d3",
       "installedAt": "2026-08-23T17:20:36.195Z",
-      "updatedAt": "2026-12-18T13:01:29.047Z"
+      "updatedAt": "2026-12-19T12:29:41.847Z"
     },
     "databricks-serverless-migration": {
       "source": "databricks/databricks-agent-skills",
@@ -10966,9 +10966,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/firecrawl/cli.git",
       "skillPath": "skills/firecrawl/SKILL.md",
-      "skillFolderHash": "0e6784621bef5d3a5fd053c1541dd82ca2b0a935",
+      "skillFolderHash": "05831882cb400bb843bee71437a72f995be90157",
       "installedAt": "2026-08-23T17:20:50.775Z",
-      "updatedAt": "2026-12-18T13:01:44.538Z"
+      "updatedAt": "2026-12-19T12:29:48.669Z"
     },
     "firecrawl-agent": {
       "source": "firecrawl/cli",
@@ -13103,9 +13103,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cypress-io/ai-toolkit.git",
       "skillPath": "skills/cypress-author/SKILL.md",
-      "skillFolderHash": "e19b10393ab54d2470fe86ed48b5e7598e365370",
+      "skillFolderHash": "df75a2dff6328f9c3e9a4db843e3456dd1b9103a",
       "installedAt": "2026-12-07T14:52:48.597Z",
-      "updatedAt": "2026-12-07T14:52:48.597Z"
+      "updatedAt": "2026-12-19T12:30:04.565Z"
     },
     "nx-workspace": {
       "source": "nrwl/nx-ai-agents-config",
