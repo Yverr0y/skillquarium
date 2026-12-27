@@ -4,11 +4,11 @@
   "skills": 2286,
   "expert_profiles": 503,
   "nodes": 2359,
-  "edges": 17127,
+  "edges": 17123,
   "generic_names_blocked": 32,
-  "tier1_edges": 5098,
-  "tier2_edges": 806,
-  "alias_edges": 4773,
+  "tier1_edges": 5095,
+  "tier2_edges": 807,
+  "alias_edges": 4770,
   "discipline_edges": 599,
   "ambiguous_aliases": 36,
   "artifact_edges": 545,
@@ -20,13 +20,13 @@
   "orphan_count": 124,
   "orphan_rate": 0.0542,
   "by_provenance": {
-   "EXTRACTED": 16341,
+   "EXTRACTED": 16337,
    "ASSERTED": 668,
    "INFERRED": 118
   },
   "by_relation": {
    "in_domain": 2286,
-   "references": 13510,
+   "references": 13506,
    "in_discipline": 599,
    "touches": 545,
    "has_step": 69,
@@ -9955,7 +9955,7 @@
    "id": "emil-design-eng",
    "type": "Skill",
    "label": "emil-design-eng",
-   "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+   "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a popover, dropdown, tooltip, modal, toast, button, or card, or when asked what would make a component or page feel better. For React Native use animate-expo.",
    "source": "skills/emil-design-eng/SKILL.md",
    "aliases": [
     "emil design eng"
@@ -75849,15 +75849,6 @@
   {
    "src": "emil-animation-performance",
    "rel": "references",
-   "dst": "emil-ask-emil",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-animation-performance named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-animation-performance",
-   "rel": "references",
    "dst": "emil-review-animations",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -75939,15 +75930,6 @@
   {
    "src": "emil-ask-emil",
    "rel": "references",
-   "dst": "emil-animation-performance",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-animation-performance named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-ask-emil",
-   "rel": "references",
    "dst": "emil-animation-vocabulary",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -76002,15 +75984,6 @@
   {
    "src": "emil-ask-emil",
    "rel": "references",
-   "dst": "emil-find-animation-opportunities",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-find-animation-opportunities named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-ask-emil",
-   "rel": "references",
    "dst": "emil-gestures",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -76060,24 +76033,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "emil-prototype named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-ask-emil",
-   "rel": "references",
-   "dst": "emil-remove-animations",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-remove-animations named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-ask-emil",
-   "rel": "references",
-   "dst": "emil-review-animations",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-review-animations named in emil-ask-emil/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -76306,6 +76261,24 @@
    "status": "accepted"
   },
   {
+   "src": "emil-design-eng",
+   "rel": "references",
+   "dst": "emil-pick-ui-library",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "emil-pick-ui-library named in emil-design-eng/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "emil-design-eng",
+   "rel": "references",
+   "dst": "linear",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "linear referenced in code/link context in emil-design-eng/SKILL.md",
+   "status": "accepted"
+  },
+  {
    "src": "emil-find-animation-opportunities",
    "rel": "in_domain",
    "dst": "domain:web-automation-frontend",
@@ -76321,15 +76294,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "emil-find-animation-opportunities named in emil-animate/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-find-animation-opportunities",
-   "rel": "references",
-   "dst": "emil-ask-emil",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-find-animation-opportunities named in emil-ask-emil/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -76614,6 +76578,15 @@
   {
    "src": "emil-pick-ui-library",
    "rel": "references",
+   "dst": "emil-design-eng",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "emil-pick-ui-library named in emil-design-eng/SKILL.md body",
+   "status": "accepted"
+  },
+  {
+   "src": "emil-pick-ui-library",
+   "rel": "references",
    "dst": "emil-gestures",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -76722,15 +76695,6 @@
   {
    "src": "emil-remove-animations",
    "rel": "references",
-   "dst": "emil-ask-emil",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-remove-animations named in emil-ask-emil/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-remove-animations",
-   "rel": "references",
    "dst": "emil-choreograph",
    "weight": 1,
    "provenance": "EXTRACTED",
@@ -76789,15 +76753,6 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "emil-review-animations named in emil-animation-performance/SKILL.md body",
-   "status": "accepted"
-  },
-  {
-   "src": "emil-review-animations",
-   "rel": "references",
-   "dst": "emil-ask-emil",
-   "weight": 1,
-   "provenance": "EXTRACTED",
-   "justification": "emil-review-animations named in emil-ask-emil/SKILL.md body",
    "status": "accepted"
   },
   {
@@ -101341,6 +101296,15 @@
    "weight": 1,
    "provenance": "EXTRACTED",
    "justification": "linear referenced in code/link context in emil-choreograph/SKILL.md",
+   "status": "accepted"
+  },
+  {
+   "src": "linear",
+   "rel": "references",
+   "dst": "emil-design-eng",
+   "weight": 1,
+   "provenance": "EXTRACTED",
+   "justification": "linear referenced in code/link context in emil-design-eng/SKILL.md",
    "status": "accepted"
   },
   {

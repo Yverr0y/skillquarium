@@ -8792,9 +8792,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/max-sixty/worktrunk.git",
       "skillPath": "skills/worktrunk/SKILL.md",
-      "skillFolderHash": "f46f18429bbc44599f24b5cb9801165b8249c73f",
+      "skillFolderHash": "f2258bd799a09b6709a959936223dd64856233bb",
       "installedAt": "2026-08-13T09:15:09.693Z",
-      "updatedAt": "2026-12-26T13:25:46.330Z"
+      "updatedAt": "2026-12-27T13:36:32.830Z"
     },
     "ast-grep": {
       "source": "ast-grep/agent-skill",
